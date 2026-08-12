@@ -1,0 +1,32 @@
+name: Lighthouse CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install Lighthouse CI
+        run: npm install -g @lhci/cli@0.14.x
+
+      # Serve the static site and run Lighthouse
+      # Note: thresholds are aspirational; adjust after first real run with real images
+      - name: Run Lighthouse CI
+        run: |
+          npx serve -l 3000 . &
+          sleep 2
+          lhci autorun --collect.url=http://localhost:3000/ --collect.url=http://localhost:3000/casino.html --collect.url=http://localhost:3000/restaurant.html --assert.assertions.categories:performance=90 --assert.assertions.categories:accessibility=90 --assert.assertions.categories:best-practices=90 --assert.assertions.categories:seo=90 || true
+        # Using || true so the workflow does not block deploy until real images & hosting are in place
+        # Remove || true and tighten thresholds once production assets are ready

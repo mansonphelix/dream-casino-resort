@@ -1,0 +1,119 @@
+{
+  "categories": [
+    {
+      "name": "Starters",
+      "items": [
+        {
+          "name": "Dim Sum Selection",
+          "description": "Steamed shrimp har gow, pork siu mai, and vegetable dumplings with soy dipping sauce.",
+          "price": "$18"
+        },
+        {
+          "name": "Vegetable Spring Rolls (V)",
+          "description": "Crispy rolls filled with wok-fresh vegetables, served with sweet chili sauce.",
+          "price": "$12"
+        },
+        {
+          "name": "Char Siu Skewers",
+          "description": "Sweet and savory pork skewers glazed in traditional barbecue sauce.",
+          "price": "$16"
+        },
+        {
+          "name": "Vegetable Bao Buns (V)",
+          "description": "Soft steamed buns filled with marinated vegetables and hoisin glaze.",
+          "price": "$14"
+        },
+        {
+          "name": "Mushroom Spring Rolls (V)",
+          "description": "Crispy rolls stuffed with shiitake mushrooms and bamboo shoots.",
+          "price": "$15"
+        },
+        {
+          "name": "Salt & Pepper Prawns",
+          "description": "Tiger prawns wok-tossed with garlic, chili, and Sichuan peppercorns.",
+          "price": "$28"
+        },
+        {
+          "name": "Asian Greens Salad",
+          "description": "Crisp bok choy, cucumber, sesame seeds, and ginger-soy dressing.",
+          "price": "$12"
+        }
+      ]
+    },
+    {
+      "name": "Mains",
+      "items": [
+        {
+          "name": "Szechuan Chicken with Fried Rice",
+          "description": "Spicy Szechuan chicken, wok-fried jasmine rice, and seasonal greens.",
+          "price": "$24"
+        },
+        {
+          "name": "Cantonese Steamed Fish",
+          "description": "Fresh fish steamed with ginger, scallions, and light soy broth.",
+          "price": "$38"
+        },
+        {
+          "name": "Wagyu Beef Chow Mein",
+          "description": "Tender wagyu strips tossed with egg noodles and wok-seared vegetables.",
+          "price": "$48"
+        },
+        {
+          "name": "Beef & Broccoli",
+          "description": "Soy-glazed beef, crisp broccoli, and steamed jasmine rice.",
+          "price": "$22"
+        },
+        {
+          "name": "Sichuan Seared Snapper",
+          "description": "Pan-seared snapper with chili bean sauce and aromatic scallions.",
+          "price": "$32"
+        },
+        {
+          "name": "Mapo Tofu (V)",
+          "description": "Silky tofu in a spicy Sichuan bean sauce with garlic and spring onions.",
+          "price": "$16"
+        }
+      ]
+    },
+    {
+      "name": "Desserts",
+      "items": [
+        {
+          "name": "Mango Sago Pudding",
+          "description": "Creamy mango pudding with tapioca pearls and a hint of coconut.",
+          "price": "$12"
+        },
+        {
+          "name": "Lychee & Mango Platter",
+          "description": "Fresh tropical fruit with lychee syrup and mint.",
+          "price": "$14"
+        },
+        {
+          "name": "Green Tea Crème Brûlée",
+          "description": "Silky green tea custard with caramelized sugar and matcha dust.",
+          "price": "$14"
+        }
+      ]
+    },
+    {
+      "name": "Drinks",
+      "items": [
+        {
+          "name": "Lychee Ginger Cooler",
+          "description": "Refreshing lychee, ginger, and sparkling water.",
+          "price": "$10"
+        },
+        {
+          "name": "Jasmine Tea",
+          "description": "Fragrant jasmine tea served hot or iced.",
+          "price": "$6"
+        },
+        {
+          "name": "Premium Tea Selection",
+          "description": "Choose from oolong, pu-erh, or jasmine.",
+          "price": "$10"
+        }
+      ]
+    }
+  ]
+}

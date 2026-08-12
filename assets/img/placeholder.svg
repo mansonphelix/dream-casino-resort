@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect fill="#1a1a1a" width="800" height="500"/>
+  <rect fill="#d4af37" x="0" y="0" width="800" height="4"/>
+  <text x="400" y="240" fill="#d4af37" font-family="Georgia,serif" font-size="28" text-anchor="middle">Dream Casino</text>
+  <text x="400" y="280" fill="#a0a0a0" font-family="system-ui,sans-serif" font-size="16" text-anchor="middle">Resort</text>
+</svg>

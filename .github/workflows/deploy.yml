@@ -1,0 +1,63 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v4
+
+      - name: Basic HTML validation (optional)
+        run: |
+          echo "Checking required files exist..."
+          test -f index.html
+          test -f casino.html
+          test -f restaurant.html
+          test -f hotel.html
+          test -f gallery.html
+          test -f contact.html
+          test -f 404.html
+          test -f robots.txt
+          test -f sitemap.xml
+          test -f assets/css/style.css
+          test -f assets/js/main.js
+          echo "All core files present."
+
+      # Optional: add image optimisation / minification here
+      # - name: Optimise images
+      #   run: |
+      #     npm install -g sharp-cli
+      #     # sharp -i assets/img/*.jpg -o assets/img/ --webp
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

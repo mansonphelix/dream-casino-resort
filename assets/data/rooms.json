@@ -1,0 +1,82 @@
+{
+  "rooms": [
+    {
+      "name": "Deluxe King Room",
+      "description": "Spacious room with king bed, city or garden view, marble bathroom.",
+      "price": "$175",
+      "amenities": [
+        "King bed",
+        "42" Smart TV",
+        "Mini bar",
+        "Free Wi-Fi",
+        "Rain shower",
+        "Work desk"
+      ]
+    },
+    {
+      "name": "Executive Suite",
+      "description": "Separate living area, premium furnishings, exclusive lounge access.",
+      "price": "$295",
+      "amenities": [
+        "King bed + sofa bed",
+        "Living room",
+        "Nespresso machine",
+        "Bath & shower",
+        "Club lounge access",
+        "Complimentary breakfast"
+      ]
+    },
+    {
+      "name": "Junior Suite",
+      "description": "Stylish suite with dedicated seating area, premium bath amenities, and refined comfort.",
+      "price": "$350",
+      "amenities": [
+        "King bed",
+        "Living nook",
+        "Rain shower",
+        "Smart minibar",
+        "Workspace",
+        "Complimentary tea"
+      ]
+    },
+    {
+      "name": "Presidential Suite",
+      "description": "Our finest accommodation with panoramic views, private dining, and butler service.",
+      "price": "$620",
+      "amenities": [
+        "Master bedroom + guest room",
+        "Private terrace",
+        "Full kitchenette",
+        "Jacuzzi bath",
+        "Butler service",
+        "Airport transfer"
+      ]
+    },
+    {
+      "name": "Family Room",
+      "description": "Two connecting rooms ideal for families, with space for up to 4 guests.",
+      "price": "$210",
+      "amenities": [
+        "2 Queen beds",
+        "Connecting option",
+        "Kids amenities",
+        "Free Wi-Fi",
+        "Mini fridge",
+        "Extra storage"
+      ]
+    },
+    {
+      "name": "Penthouse Suite",
+      "description": "Ultimate luxury with private rooftop access, personalised concierge support, and sweeping city views.",
+      "price": "$895",
+      "amenities": [
+        "Private rooftop",
+        "Executive desk",
+        "Butler service",
+        "Panoramic views",
+        "Premium lounge access",
+        "Welcome champagne"
+      ]
+    }
+  ]
+}
